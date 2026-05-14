@@ -1,0 +1,7 @@
+{
+  "additional_files": [
+    "src/addons/TylerAustin/WebsiteVerificationEnhancement/build.json",
+    "js/TylerAustin/WebsiteVerificationEnhancement/WebsiteVerification.js",
+    "js/TylerAustin/WebsiteVerificationEnhancement/XenForoVerification.js"
+  ]
+}

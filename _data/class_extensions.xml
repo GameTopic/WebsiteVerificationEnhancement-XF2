@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class_extensions>
+  <extension from_class="MJ\SupportTicket\Pub\Controller\Ticket" to_class="TylerAustin\WebsiteVerificationEnhancement\MJ\SupportTicket\Pub\Controller\Ticket" execute_order="100" active="1"/>
+  <extension from_class="NF\Tickets\Pub\Controller\Ticket" to_class="TylerAustin\WebsiteVerificationEnhancement\NF\Tickets\Pub\Controller\Ticket" execute_order="100" active="1"/>
+  <extension from_class="OzzModz\WebsiteVerification\Entity\XenforoLicense" to_class="TylerAustin\WebsiteVerificationEnhancement\OzzModz\WebsiteVerification\Entity\XenforoLicense" execute_order="100" active="1"/>
+  <extension from_class="XFA\RMMarketplaceCart\Pub\Controller\Cart" to_class="TylerAustin\WebsiteVerificationEnhancement\XFA\RMMarketplaceCart\Pub\Controller\Cart" execute_order="999900" active="1"/>
+  <extension from_class="XFA\RMMarketplaceCart\XFRM\Entity\ResourceItem" to_class="TylerAustin\WebsiteVerificationEnhancement\XFA\RMMarketplaceCart\XFRM\Entity\ResourceItem" execute_order="999900" active="1"/>
+  <extension from_class="XFA\RMMarketplace\Pub\Controller\License" to_class="TylerAustin\WebsiteVerificationEnhancement\XFA\RMMarketplace\Pub\Controller\License" execute_order="999900" active="1"/>
+  <extension from_class="XFA\RMMarketplace\Pub\Controller\Purchase" to_class="TylerAustin\WebsiteVerificationEnhancement\XFA\RMMarketplace\Pub\Controller\Purchase" execute_order="999900" active="1"/>
+  <extension from_class="XFA\RMMarketplace\XFRM\Entity\ResourceItem" to_class="TylerAustin\WebsiteVerificationEnhancement\XFA\RMMarketplace\XFRM\Entity\ResourceItem" execute_order="999900" active="1"/>
+  <extension from_class="XFRM\Entity\ResourceItem" to_class="TylerAustin\WebsiteVerificationEnhancement\XFRM\Entity\ResourceItem" execute_order="999900" active="1"/>
+  <extension from_class="XFRM\Pub\Controller\ResourceItem" to_class="TylerAustin\WebsiteVerificationEnhancement\XFRM\Pub\Controller\ResourceItem" execute_order="999900" active="1"/>
+  <extension from_class="XFRM\Pub\Controller\ResourceVersion" to_class="TylerAustin\WebsiteVerificationEnhancement\XFRM\Pub\Controller\ResourceVersion" execute_order="999900" active="1"/>
+  <extension from_class="XF\Pub\Controller\Register" to_class="TylerAustin\WebsiteVerificationEnhancement\XF\Pub\Controller\Register" execute_order="100" active="1"/>
+  <extension from_class="XF\Service\User\Registration" to_class="TylerAustin\WebsiteVerificationEnhancement\XF\Service\User\Registration" execute_order="100" active="1"/>
+</class_extensions>

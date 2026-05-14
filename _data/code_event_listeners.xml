@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<code_event_listeners>
+  <listener event_id="controller_pre_dispatch" execute_order="999999" callback_class="TylerAustin\WebsiteVerificationEnhancement\Listener" callback_method="controllerPreDispatch" active="1"/>
+  <listener event_id="templater_template_pre_render" execute_order="100" callback_class="TylerAustin\WebsiteVerificationEnhancement\Listener" callback_method="templaterTemplatePreRender" active="1" hint="public:mjst_ticket_view"/>
+  <listener event_id="templater_template_pre_render" execute_order="100" callback_class="TylerAustin\WebsiteVerificationEnhancement\Listener" callback_method="templaterTemplatePreRender" active="1" hint="public:nf_tickets_ticket_wrapper"/>
+</code_event_listeners>

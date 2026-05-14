@@ -1,0 +1,27 @@
+{
+    "legacy_addon_id": "",
+    "title": "[TylerAustin] Website Verification Enhancement",
+    "description": "Enhancements for [OzzModz] Website Verification with Marketplace, ticketing, and network-risk checks",
+    "version_id": 1000120,
+    "version_string": "1.0.0 Beta 2",
+    "dev": "TylerAustin",
+    "dev_url": "https://tyleraustins.com",
+    "faq_url": "",
+    "support_url": "",
+    "extra_urls": [],
+    "require": {
+        "XF": [
+            2030070,
+            "XenForo 2.3.0"
+        ],
+        "php": [
+            "8.3.0",
+            "PHP 8.3.0+"
+        ],
+        "OzzModz/WebsiteVerification": [
+            2000194,
+            "[OzzModz] Website Verification 2.0.1 Patch Level 4"
+        ]
+    },
+    "icon": "icon.png"
+}

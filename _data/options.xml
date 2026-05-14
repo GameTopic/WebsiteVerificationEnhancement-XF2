@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<options>
+  <option option_id="ta_wve_blockConnectionTypes" edit_format="checkbox" data_type="array" advanced="0">
+    <default_value>{"vpn":true,"proxy":true,"tor":true,"datacenter":false}</default_value>
+    <edit_format_params>vpn={{ phrase('ta_wve_connection_type_vpn') }}
+proxy={{ phrase('ta_wve_connection_type_proxy') }}
+tor={{ phrase('ta_wve_connection_type_tor') }}
+datacenter={{ phrase('ta_wve_connection_type_datacenter') }}</edit_format_params>
+    <sub_options>vpn
+proxy
+tor
+datacenter</sub_options>
+    <relation group_id="ozzmodz_wv" display_order="20"/>
+  </option>
+  <option option_id="ta_wve_blockRiskyConnections" edit_format="onoff" data_type="boolean" advanced="0">
+    <default_value>0</default_value>
+    <relation group_id="ozzmodz_wv" display_order="10"/>
+  </option>
+  <option option_id="ta_wve_connectionApiTimeout" edit_format="spinbox" data_type="unsigned_integer" advanced="0">
+    <default_value>3</default_value>
+    <edit_format_params>units={{ phrase('seconds') }}</edit_format_params>
+    <relation group_id="ozzmodz_wv" display_order="40"/>
+  </option>
+  <option option_id="ta_wve_connectionApiUrl" edit_format="textbox" data_type="string" advanced="0">
+    <default_value>https://api.ipapi.is/?q={ip}</default_value>
+    <relation group_id="ozzmodz_wv" display_order="30"/>
+  </option>
+  <option option_id="ta_wve_recheckDnsFileViaCron" edit_format="onoff" data_type="boolean" advanced="0">
+    <default_value>1</default_value>
+    <relation group_id="ozzmodz_wv" display_order="100"/>
+  </option>
+  <option option_id="ta_wve_registrationAutoAddWebsite" edit_format="onoff" data_type="boolean" advanced="0">
+    <default_value>1</default_value>
+    <relation group_id="ozzmodz_wv" display_order="250"/>
+  </option>
+  <option option_id="ta_wve_registrationEnabled" edit_format="onoff" data_type="boolean" advanced="0">
+    <default_value>0</default_value>
+    <relation group_id="ozzmodz_wv" display_order="200"/>
+  </option>
+  <option option_id="ta_wve_registrationRequireDomain" edit_format="onoff" data_type="boolean" advanced="0">
+    <default_value>1</default_value>
+    <relation group_id="ozzmodz_wv" display_order="210"/>
+  </option>
+  <option option_id="ta_wve_registrationRequireDomainMatch" edit_format="onoff" data_type="boolean" advanced="0">
+    <default_value>1</default_value>
+    <relation group_id="ozzmodz_wv" display_order="240"/>
+  </option>
+  <option option_id="ta_wve_registrationRequireToken" edit_format="onoff" data_type="boolean" advanced="0">
+    <default_value>0</default_value>
+    <relation group_id="ozzmodz_wv" display_order="220"/>
+  </option>
+  <option option_id="ta_wve_registrationRequireValidLicense" edit_format="onoff" data_type="boolean" advanced="0">
+    <default_value>1</default_value>
+    <relation group_id="ozzmodz_wv" display_order="230"/>
+  </option>
+  <option option_id="ta_wve_ticketSidebarLimit" edit_format="spinbox" data_type="unsigned_integer" advanced="0">
+    <default_value>5</default_value>
+    <relation group_id="ozzmodz_wv" display_order="300"/>
+  </option>
+</options>

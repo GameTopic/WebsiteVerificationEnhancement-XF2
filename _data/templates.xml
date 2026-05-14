@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates>
+  <template type="public" title="ta_wve_register_fields" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[<xf:if is="$xf.options.ta_wve_registrationEnabled">
+	<xf:textboxrow name="ta_wve_domain"
+		label="{{ phrase('ta_wve_registration_domain') }}"
+		explain="{{ phrase('ta_wve_registration_domain_explain') }}"
+		required="{$xf.options.ta_wve_registrationRequireDomain}" />
+
+	<xf:textboxrow name="ta_wve_xf_token"
+		label="{{ phrase('ta_wve_registration_xf_token') }}"
+		explain="{{ phrase('ta_wve_registration_xf_token_explain') }}"
+		required="{$xf.options.ta_wve_registrationRequireToken}" />
+</xf:if>]]></template>
+  <template type="public" title="ta_wve_ticket_license_sidebar" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[<xf:if is="$taWveLicenseSidebar && $taWveLicenseSidebar.user">
+	<div class="block">
+		<div class="block-container">
+			<h3 class="block-minorHeader">{{ phrase('ta_wve_ticket_license_sidebar_title') }}</h3>
+
+			<div class="block-body block-row block-row--minor">
+				<dl class="pairs pairs--justified pairs--plainLabel">
+					<dt>{{ phrase('ta_wve_ticket_license_websites') }}</dt>
+					<dd>{$taWveLicenseSidebar.websiteCount|number}</dd>
+				</dl>
+				<dl class="pairs pairs--justified pairs--plainLabel">
+					<dt>{{ phrase('ta_wve_ticket_license_verified_websites') }}</dt>
+					<dd>{$taWveLicenseSidebar.verifiedCount|number}</dd>
+				</dl>
+				<xf:if is="$taWveLicenseSidebar.rmMarketplaceInstalled">
+					<dl class="pairs pairs--justified pairs--plainLabel">
+						<dt>{{ phrase('ta_wve_ticket_license_rm_replace_url_option') }}</dt>
+						<dd>{{ $taWveLicenseSidebar.rmReplaceLicenseUrlEnabled ? phrase('yes') : phrase('no') }}</dd>
+					</dl>
+				</xf:if>
+			</div>
+
+			<xf:if is="$taWveLicenseSidebar.websites is not empty">
+				<ol class="block-body">
+					<xf:foreach loop="$taWveLicenseSidebar.websites" value="$website">
+						<li class="block-row block-row--minor">
+							<div class="contentRow">
+								<div class="contentRow-main">
+									<div class="contentRow-title">
+										{$website.domain}
+									</div>
+									<div class="contentRow-minor">
+										<ul class="listInline listInline--bullet">
+											<li>{{ phrase('ta_wve_ticket_license_status') }}: {$website.license_status}</li>
+											<li>{{ phrase('ta_wve_ticket_license_domain') }}: {$website.license_domain}</li>
+											<xf:if is="$website.license_key_masked">
+												<li>{{ phrase('ta_wve_ticket_license_key') }}: {$website.license_key_masked}</li>
+											</xf:if>
+											<xf:if is="$website.purchase_date">
+												<li>{{ phrase('ta_wve_ticket_license_purchase_date') }}: <xf:date time="{$website.purchase_date}" /></li>
+											</xf:if>
+											<xf:if is="$website.expiry_date">
+												<li>{{ phrase('ta_wve_ticket_license_expiry_date') }}: <xf:date time="{$website.expiry_date}" /></li>
+											</xf:if>
+											<xf:if is="$website.renewal_date">
+												<li>{{ phrase('ta_wve_ticket_license_renewal_date') }}: <xf:date time="{$website.renewal_date}" /></li>
+											</xf:if>
+											<xf:if is="$website.rm_resource_title">
+												<li>{{ phrase('ta_wve_ticket_license_resource') }}: {$website.rm_resource_title}</li>
+											</xf:if>
+											<xf:if is="$website.xf_last_check_date">
+												<li>{{ phrase('ta_wve_ticket_license_last_check') }}: <xf:date time="{$website.xf_last_check_date}" /></li>
+											</xf:if>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</li>
+					</xf:foreach>
+				</ol>
+			<xf:else />
+				<div class="block-body">
+					<div class="block-row">{{ phrase('ta_wve_ticket_license_no_websites') }}</div>
+				</div>
+			</xf:if>
+		</div>
+	</div>
+</xf:if>]]></template>
+</templates>

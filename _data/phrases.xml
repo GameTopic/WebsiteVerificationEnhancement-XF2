@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<phrases>
+  <phrase title="cron_entry.ta_wve_dns_file_recheck" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[[TylerAustin] Website Verification Enhancement: Recheck DNS/file verifications]]></phrase>
+  <phrase title="option.ta_wve_blockConnectionTypes" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Connection types to block]]></phrase>
+  <phrase title="option.ta_wve_blockRiskyConnections" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Block risky network connections]]></phrase>
+  <phrase title="option.ta_wve_connectionApiTimeout" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Connection lookup timeout]]></phrase>
+  <phrase title="option.ta_wve_connectionApiUrl" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Connection lookup API URL]]></phrase>
+  <phrase title="option.ta_wve_recheckDnsFileViaCron" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Enable cron-based DNS/file rechecks]]></phrase>
+  <phrase title="option.ta_wve_registrationAutoAddWebsite" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Auto-add website record after registration]]></phrase>
+  <phrase title="option.ta_wve_registrationEnabled" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Enable registration verification checks]]></phrase>
+  <phrase title="option.ta_wve_registrationRequireDomain" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Require domain at registration]]></phrase>
+  <phrase title="option.ta_wve_registrationRequireDomainMatch" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Require token/domain match at registration]]></phrase>
+  <phrase title="option.ta_wve_registrationRequireToken" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Require XenForo validation token at registration]]></phrase>
+  <phrase title="option.ta_wve_registrationRequireValidLicense" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Require valid XenForo token]]></phrase>
+  <phrase title="option.ta_wve_ticketSidebarLimit" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Ticket sidebar website limit]]></phrase>
+  <phrase title="option_explain.ta_wve_blockConnectionTypes" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Select which detected connection types should be blocked.]]></phrase>
+  <phrase title="option_explain.ta_wve_blockRiskyConnections" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Blocks downloads/purchases/cart actions for selected risky connection types (VPN, proxy, Tor, datacenter).]]></phrase>
+  <phrase title="option_explain.ta_wve_connectionApiTimeout" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[HTTP timeout in seconds for IP risk lookups.]]></phrase>
+  <phrase title="option_explain.ta_wve_connectionApiUrl" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[URL template used to look up IP reputation. Use <code>{ip}</code> as placeholder for the visitor IP.]]></phrase>
+  <phrase title="option_explain.ta_wve_recheckDnsFileViaCron" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Enables daily cron scheduling for DNS/file verification rechecks alongside XenForo license rechecks.]]></phrase>
+  <phrase title="option_explain.ta_wve_registrationAutoAddWebsite" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[When registration verification passes, automatically create a website verification record for the new user.]]></phrase>
+  <phrase title="option_explain.ta_wve_registrationEnabled" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Adds website/token inputs to registration and validates them according to the options below.]]></phrase>
+  <phrase title="option_explain.ta_wve_registrationRequireDomain" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Require visitors to provide a website domain at registration.]]></phrase>
+  <phrase title="option_explain.ta_wve_registrationRequireDomainMatch" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[If enabled, the provided domain must match the domain returned by XenForo token validation.]]></phrase>
+  <phrase title="option_explain.ta_wve_registrationRequireToken" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Require visitors to provide a XenForo license validation token at registration.]]></phrase>
+  <phrase title="option_explain.ta_wve_registrationRequireValidLicense" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[If enabled and a token is provided, the token must validate against XenForo's customer API.]]></phrase>
+  <phrase title="option_explain.ta_wve_ticketSidebarLimit" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Maximum number of website/license rows shown in the ticket sidebar block.]]></phrase>
+  <phrase title="ta_wve_connection_type_datacenter" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Datacenter]]></phrase>
+  <phrase title="ta_wve_connection_type_proxy" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Proxy]]></phrase>
+  <phrase title="ta_wve_connection_type_tor" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Tor]]></phrase>
+  <phrase title="ta_wve_connection_type_vpn" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[VPN]]></phrase>
+  <phrase title="ta_wve_download_blocked_connection_type" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Downloads are blocked while using a {type} connection.]]></phrase>
+  <phrase title="ta_wve_marketplace_blocked_connection_type" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Marketplace actions are blocked while using a {type} connection.]]></phrase>
+  <phrase title="ta_wve_marketplace_download_blocked_connection_type" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Marketplace download is blocked while using a {type} connection.]]></phrase>
+  <phrase title="ta_wve_rechecking_dns_and_file_verifications" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Rechecking DNS and file verifications]]></phrase>
+  <phrase title="ta_wve_registration_domain" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Website domain]]></phrase>
+  <phrase title="ta_wve_registration_domain_already_verified" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[This domain is already verified by another account.]]></phrase>
+  <phrase title="ta_wve_registration_domain_explain" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Enter your website domain without protocol (for example: <code>example.com</code>).]]></phrase>
+  <phrase title="ta_wve_registration_domain_required" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[A website domain is required.]]></phrase>
+  <phrase title="ta_wve_registration_invalid_domain" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Please enter a valid domain.]]></phrase>
+  <phrase title="ta_wve_registration_invalid_license_token" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[The XenForo validation token is invalid.]]></phrase>
+  <phrase title="ta_wve_registration_license_lookup_failed" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Unable to verify XenForo token: {error}]]></phrase>
+  <phrase title="ta_wve_registration_token_required" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[A XenForo validation token is required.]]></phrase>
+  <phrase title="ta_wve_registration_xf_token" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[XenForo validation token]]></phrase>
+  <phrase title="ta_wve_registration_xf_token_explain" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[If provided, this token can be verified during registration.]]></phrase>
+  <phrase title="ta_wve_ticket_license_domain" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[License domain]]></phrase>
+  <phrase title="ta_wve_ticket_license_domain_match" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Domain match]]></phrase>
+  <phrase title="ta_wve_ticket_license_expiry_date" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Expiry date]]></phrase>
+  <phrase title="ta_wve_ticket_license_key" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[License key]]></phrase>
+  <phrase title="ta_wve_ticket_license_last_check" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Last check]]></phrase>
+  <phrase title="ta_wve_ticket_license_no_websites" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[No website verification records found for this user.]]></phrase>
+  <phrase title="ta_wve_ticket_license_purchase_date" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Purchased date]]></phrase>
+  <phrase title="ta_wve_ticket_license_renewal_date" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Renewal date]]></phrase>
+  <phrase title="ta_wve_ticket_license_resource" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Resource]]></phrase>
+  <phrase title="ta_wve_ticket_license_rm_replace_url_option" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[RM replace URL option]]></phrase>
+  <phrase title="ta_wve_ticket_license_sidebar_title" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[XenForo license verification]]></phrase>
+  <phrase title="ta_wve_ticket_license_status" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[License status]]></phrase>
+  <phrase title="ta_wve_ticket_license_status_active" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Active]]></phrase>
+  <phrase title="ta_wve_ticket_license_status_domain_mismatch" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Domain mismatch]]></phrase>
+  <phrase title="ta_wve_ticket_license_status_expired" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Expired]]></phrase>
+  <phrase title="ta_wve_ticket_license_status_inactive" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Inactive]]></phrase>
+  <phrase title="ta_wve_ticket_license_status_invalid" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Invalid]]></phrase>
+  <phrase title="ta_wve_ticket_license_status_not_checked" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Not checked]]></phrase>
+  <phrase title="ta_wve_ticket_license_status_valid" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Valid]]></phrase>
+  <phrase title="ta_wve_ticket_license_validation_token" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Validation token]]></phrase>
+  <phrase title="ta_wve_ticket_license_verified_websites" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Verified websites]]></phrase>
+  <phrase title="ta_wve_ticket_license_websites" version_id="1000110" version_string="1.0.0 Beta 2"><![CDATA[Websites]]></phrase>
+</phrases>

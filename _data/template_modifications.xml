@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<template_modifications>
+  <modification type="public" template="mjst_ticket_view" modification_key="ta_wve_mj_tickets_sidebar" description="Add XenForo license sidebar block for BR Support Ticket System" execution_order="50" enabled="1" action="str_replace">
+    <find><![CDATA[<xf:widgetpos id="mjst_ticket_view_sidebar" context-ticket="{$ticket}" position="sidebar" />]]></find>
+    <replace><![CDATA[<xf:if is="(is_addon_active('MJ/SupportTicket') || is_addon_active('MJ-SupportTicket')) && (is_addon_active('OzzModz/WebsiteVerification') || is_addon_active('OzzModz-WebsiteVerification'))">
+		<xf:include template="ta_wve_ticket_license_sidebar" />
+	</xf:if>
+<xf:widgetpos id="mjst_ticket_view_sidebar" context-ticket="{$ticket}" position="sidebar" />]]></replace>
+  </modification>
+  <modification type="public" template="nf_tickets_ticket_wrapper" modification_key="ta_wve_nf_tickets_sidebar" description="Add XenForo license sidebar block for NF Tickets" execution_order="50" enabled="1" action="str_replace">
+    <find><![CDATA[<!--[NF\Tickets:user_info:bottom]-->]]></find>
+    <replace><![CDATA[<!--[NF\Tickets:user_info:bottom]-->
+<xf:if is="(is_addon_active('NF/Tickets') || is_addon_active('NF-Tickets')) && (is_addon_active('OzzModz/WebsiteVerification') || is_addon_active('OzzModz-WebsiteVerification'))">
+		<xf:include template="ta_wve_ticket_license_sidebar" />
+	</xf:if>]]></replace>
+  </modification>
+  <modification type="public" template="register_form" modification_key="ta_wve_register_form_fields" description="Add website verification fields to registration" execution_order="50" enabled="1" action="preg_replace">
+    <find><![CDATA[<xf:macro id="register_macros::custom_fields" />]]></find>
+    <replace><![CDATA[<xf:if is="is_addon_active('OzzModz/WebsiteVerification') || is_addon_active('OzzModz-WebsiteVerification')">
+		<xf:include template="ta_wve_register_fields" />
+	</xf:if>
+$1]]></replace>
+  </modification>
+</template_modifications>
